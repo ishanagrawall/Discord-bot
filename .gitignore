@@ -1,0 +1,7 @@
+# Ignore environment files and local databases
+ids.env
+playlists.db
+__pycache__/
+*.pyc
+.env
+service-account.json
